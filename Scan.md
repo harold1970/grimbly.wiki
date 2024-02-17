@@ -1,4 +1,4 @@
-# SCAN Command Documentation
+# Scan Command Documentation
 ## Overview
 
 The scan command is used to prompt the user for input during script execution. It allows interaction with the user by capturing input from the standard input stream.
