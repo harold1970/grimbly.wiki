@@ -1,1 +1,1 @@
-## [LD](LD)
+## [LD](https://github.com/harold1970/python-interpeter/wiki/LD)
