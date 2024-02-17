@@ -3,7 +3,7 @@ Overview
 
 The ld command is used to load a value into a variable within the interpreter's custom scripting language. It allows assigning values to variables for later use in the script.
 
-# Syntax
+## Syntax
 
 ld|type|variable|value
 
@@ -11,7 +11,7 @@ ld|type|variable|value
 *    variable: Specifies the name of the variable to which the value will be assigned.
 *   value: Represents the value to be loaded into the variable. The format and interpretation of the value depend on its data type.
 
-# Usage Examples
+## Usage Examples
 
   Load Integer Value:
 
@@ -25,6 +25,6 @@ Load Character Value:
 
 Here, the character value 'hello world' is loaded into the variable a.
 
-# Notes
+## Notes
 
 *    Ensure that the type parameter matches the actual data type of the value being loaded.
