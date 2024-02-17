@@ -1,4 +1,4 @@
-# EXIT Command Documentation
+# Exit Command Documentation
 ## Overview
 
 The exit command is used to terminate the script execution. It allows ending the script prematurely, typically used to halt execution under specific conditions or at the end of the script.
