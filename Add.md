@@ -2,11 +2,11 @@
 ## Overview
 the add command is used to add the variables **a** and **b** and stores the output in **a**
 
-# Syntax
+## Syntax
 
 *add*
 
-# Usage Example:
+## Usage Example:
 ```
 ld|int|a|10
 ld|int|b|2
