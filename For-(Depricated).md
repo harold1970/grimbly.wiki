@@ -1,4 +1,4 @@
-# For Command Documentation
+# For Command Documentation **DEPRECATED**
 ## Overview
 
 The for command is used for creating loops within the script. It allows executing a block of code repeatedly as long as a specified condition evaluates to true.
