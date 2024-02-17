@@ -12,8 +12,8 @@ The while command is used for creating loops within the script. It allows execut
 
 ## Usage Example
 
-`print a
-while|a|10|+|0`
+`print a`
+`while|a|10|+|0`
 
 This command creates a loop that continues to print the value of a as long as it is less than 10.
 Notes
