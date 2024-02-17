@@ -4,3 +4,7 @@
 ## [If](https://github.com/harold1970/python-interpeter/wiki/If)
 ## [Exit](https://github.com/harold1970/python-interpeter/wiki/Exit)
 ## [While](https://github.com/harold1970/python-interpeter/wiki/While)
+## [Add](https://github.com/harold1970/python-interpeter/wiki/Add)
+## [Mul](https://github.com/harold1970/python-interpeter/wiki/Mul)
+## [Div](https://github.com/harold1970/python-interpeter/wiki/Div)
+## [Sub](https://github.com/harold1970/python-interpeter/wiki/Sub)
