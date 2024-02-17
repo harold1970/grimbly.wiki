@@ -1,4 +1,4 @@
-# Sub (Subtract)
+# Sub (Subtract) documentation
 ## Overview
 used to subtract *a - b* or *b - a* and store it in **a** or **b**
 
