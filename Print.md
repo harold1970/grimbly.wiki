@@ -1,4 +1,4 @@
-# PRINT Command Documentation
+# Print Command Documentation
 ## Overview
 
 The print command is used to output the value of a variable to the standard output stream. It allows displaying information or results to the user during script execution.
