@@ -20,6 +20,10 @@ target_instruction: Specifies the instruction to execute if the condition is tru
 `if|a|==|10|`
 
 This command checks if the value of variable a is equal to b. If true, jumps to *pc* 10
+
+## If exit
+the same as *if* but if the statement is true then exit
+
 ## Notes
 
 *    The if command allows implementing conditional logic within the script, enabling branching based on variable values or expressions.
