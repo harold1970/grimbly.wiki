@@ -1,4 +1,4 @@
-# If Command Documentation
+# If Command Documentation DEPRECATED
 ## Overview
 
 The if command is used for conditional branching within the script. It allows executing different code blocks based on the evaluation of a condition.
