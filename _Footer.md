@@ -1,7 +1,7 @@
 ## [LD](https://github.com/harold1970/python-interpeter/wiki/LD)
 ## [Scan](https://github.com/harold1970/python-interpeter/wiki/Scan)
 ## [Print](https://github.com/harold1970/python-interpeter/wiki/Print)
-## [If](https://github.com/harold1970/python-interpeter/wiki/If) # DEPRECATED
+## [If](https://github.com/harold1970/python-interpeter/wiki/If) DEPRECATED
 ## [Exit](https://github.com/harold1970/python-interpeter/wiki/Exit)
 ## [For](https://github.com/harold1970/python-interpeter/wiki/For)
 ## [Add](https://github.com/harold1970/python-interpeter/wiki/Add)
