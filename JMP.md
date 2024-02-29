@@ -12,9 +12,12 @@ if it is true jump to the location else skip over the line
 /| loads a = 10 and b = 5
 ld|int|a|10
 ld|int|b|5
-/| jump to line 4 if a != b
+/| jump to line 7 if a != b
 jmp|a|!|b|7
 /| jump to line 0 if a == a
 jmp|a|==|a|0
 print|hello world
 ```
+this script loads the value 10 into a and 5 into b
+then if a != b go to line 7 (print|hello world)
+if a == b go to line 0 (/| loads a = 10 and b = 5)
