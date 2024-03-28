@@ -4,7 +4,7 @@
 the mov command is used to transfer data between variables.
 
 ## syntax
-mov|variable 1|variable
+mov|variable 1|variable 2
 * variable 1: variable to store transfer data 
 * variable 2: variable to transfer data
 ## usage examples
