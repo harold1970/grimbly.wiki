@@ -6,7 +6,7 @@ The print command is used to output the value of a variable to the standard outp
 
 
 
-*print|variable*
+*print|char or var|variable or string*
 
 *    variable: Specifies the name of the variable whose value will be printed.
 
