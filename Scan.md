@@ -7,13 +7,15 @@ The scan command is used to prompt the user for input during script execution. I
 *scan|type|variable|prompt_message*
 
 type:char or int
+
 variable: the variable you want to store the user input in
+
 prompt_message: Specifies the message to display as a prompt to the user.
 
 ## Usage Example
 
 
-`scan|Enter your name:` 
+`scan|char|name|Enter your name:` 
 
 This command prompts the user to enter their name with the message "Enter your name: ".
 ## Notes
